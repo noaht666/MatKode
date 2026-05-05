@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 
 namespace ConsoleApp4
 {
@@ -12,7 +12,7 @@ namespace ConsoleApp4
             string tekst = "";
             for (int x = 0; x <= 4; x++)
             {
-                for (int i = 1; i < 20; i++)
+                for (int i = 0; i < 20; i++)
                 {
                     v = rnd.Next(0, 11);
                     array[i] += v;
@@ -22,6 +22,7 @@ namespace ConsoleApp4
                 Console.WriteLine();
                 array = new int[20];
             }
+            Console.ReadKey();
         }
     }
 }
