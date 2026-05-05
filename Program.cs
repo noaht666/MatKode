@@ -8,7 +8,7 @@ namespace ConsoleApp4
         {
             Random rnd = new Random();
             int[] array = new int[20];
-            int v = 0;
+            int v;
             string tekst = "";
             for (int x = 0; x <= 4; x++)
             {
